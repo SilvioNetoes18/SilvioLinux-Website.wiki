@@ -39,17 +39,17 @@ Performace Requirements Based on Debian Legacy 32-Bit
 Minimum Requirements Based on Slackware Legacy 32-Bit
 
 32MB Memory Ram
-133MHz Processor
+100MHz Intel 486DX4-100 Processor
 1GB Storage Disk
 
 Recommended Requirements Based on Slackware Legacy 32-Bit
 
 64MB Memory Ram
-166MHz Processor
+133MHz Pentium-S Processor
 2GB Storage Disk
 
 Performace Requirements Based on Slackware Legacy 32-Bit
 
 128MB Memory Ram
-200MHz Processor
+166MHz Pentium-S Processor
 4GB Storage Disk
